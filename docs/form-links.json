@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-21T14:12:30.653Z",
+  "generatedAt": "2026-12-03T14:06:53.824Z",
   "indexUrl": "https://shittoruad-gif.github.io/shittoru-service-docs/",
   "choices": [
     {
@@ -106,12 +106,12 @@
         {
           "label": "資料：サービス紹介",
           "url": "https://shittoruad-gif.github.io/shittoru-service-docs/v/makaseru-general.html",
-          "updated": "2026-11-10"
+          "updated": "2026-11-21"
         },
         {
           "label": "資料：はじめての方向け（専門用語なし）",
           "url": "https://shittoruad-gif.github.io/shittoru-service-docs/v/makaseru-beginner.html",
-          "updated": "2026-11-10"
+          "updated": "2026-11-21"
         }
       ]
     },
